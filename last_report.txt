@@ -1,6 +1,12 @@
-⚠️  [shopuscards] passage 2026-11-28T19:56:52+00:00 PARTIAL (179 produits) — ignoré, référence = dernier passage complet
-⚠️  [wolfdentcg] passage 2026-11-28T19:56:52+00:00 PARTIAL (32446 produits) — ignoré, référence = dernier passage complet
-(680 observation(s) 'stale' ignorées : produit plus présent au dernier passage du shop — historique conservé)
+⚠️  [shopuscards] passage 2026-11-29T07:03:49+00:00 PARTIAL (174 produits) — ignoré, référence = dernier passage complet
+⚠️  [wolfdentcg] passage 2026-11-29T07:03:49+00:00 PARTIAL (32445 produits) — ignoré, référence = dernier passage complet
+(673 observation(s) 'stale' ignorées : produit plus présent au dernier passage du shop — historique conservé)
+
+========================================================================
+  🔔 RESTOCKS depuis le passage précédent
+========================================================================
+  🔔 RESTOCK  PANINI_2025-26_HOOPS_HANGER  fancave  $24.99  https://fancave.com/products/2025-26-topps-nba-hoops-basketball-hanger-box
+  🔔 RESTOCK  TOPPS_2025-26_HOOPS_BLASTER  fancave  $39.99  https://fancave.com/products/2025-26-topps-nba-hoops-basketball-blaster-box
 
 ========================================================================
   RETAIL
@@ -19,7 +25,7 @@
         RC_YEAR
    6. hiddengems       $   19.99  SOLD OUT  landed≈€  33.47  (score 1.00)
         RC_YEAR
-   ask $34.95   sold $20.00   [ebay_sold 2026-08-19] | buy ≤ $27.00   | watch ≤ $31.00   | EU €49.99  ⏳ STALE THRESHOLD (103 j)
+   ask $34.95   sold $20.00   [ebay_sold 2026-08-19] | buy ≤ $27.00   | watch ≤ $31.00   | EU €49.99  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $19.99 (le 2026-08-17, hiddengems, 11 shop(s) vus) | cheapest live $34.99
    BEST → ehcards  https://ehcards.com/products/2023-24-panini-phoenix-basketball-6-pack-blaster-box
 
@@ -36,7 +42,7 @@
         RC_YEAR  VERIFY
    6. boxseat          $   49.99  SOLD OUT  landed≈€  64.50  (score 1.00)
         RC_YEAR  VERIFY
-   ask $34.96   sold n/a      | buy ≤ $30.00   | watch ≤ $35.00   | EU n/a  ⏳ STALE THRESHOLD (103 j)
+   ask $34.96   sold n/a      | buy ≤ $30.00   | watch ≤ $35.00   | EU n/a  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $20.00 (le 2026-08-17, hiddengems, 8 shop(s) vus) | aucun live
    RESTOCK TARGET $20.00  — surveillance, pas une valeur de marché
 
@@ -53,7 +59,7 @@
         RC_YEAR  VERIFY  MARKET DATA INSUFFICIENT
    6. rlsports         $   64.99  SOLD OUT  landed≈€  80.01  (score 1.00)
         RC_YEAR  VERIFY  MARKET DATA INSUFFICIENT
-   ask n/a      sold n/a      | buy ≤ $60.00   | watch ≤ $75.00   | EU €149.00  ⏳ STALE THRESHOLD (103 j)
+   ask n/a      sold n/a      | buy ≤ $60.00   | watch ≤ $75.00   | EU €149.00  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $35.00 (le 2026-08-17, hiddengems, 9 shop(s) vus) | cheapest live $139.99
    BEST → ehcards  https://ehcards.com/products/2023-24-panini-premium-stock-basketball-mega-box
 
@@ -70,7 +76,7 @@
         RC_YEAR  VERIFY
    6. rlsports         $   74.95  SOLD OUT  landed≈€  90.32  (score 1.00)
         RC_YEAR  VERIFY
-   ask $119.95  sold n/a      | buy ≤ $60.00   | watch ≤ $80.00   | EU €116.66  ⏳ STALE THRESHOLD (103 j)
+   ask $119.95  sold n/a      | buy ≤ $60.00   | watch ≤ $80.00   | EU €116.66  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $60.00 (le 2026-08-17, awesome, 6 shop(s) vus) | aucun live
    RESTOCK TARGET $60.00  — surveillance, pas une valeur de marché
 
@@ -87,7 +93,7 @@
         RC_YEAR  MARKET DATA INSUFFICIENT
    6. tanteo           $   74.90  SOLD OUT  landed≈€  90.26  (score 1.00)
         RC_YEAR  VERIFY  MARKET DATA INSUFFICIENT  FR
-   ask n/a      sold n/a      | buy ≤ $40.00   | watch ≤ $45.00   | EU n/a  ⏳ STALE THRESHOLD (103 j)
+   ask n/a      sold n/a      | buy ≤ $40.00   | watch ≤ $45.00   | EU n/a  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $35.00 (le 2026-08-17, hiddengems, 6 shop(s) vus) | aucun live
    RESTOCK TARGET $35.00  — surveillance, pas une valeur de marché
 
@@ -104,7 +110,7 @@
         RC_YEAR  VERIFY
    6. worldchampion    $   60.00  SOLD OUT  landed≈€  74.85  (score 1.00)
         RC_YEAR  VERIFY
-   ask $63.95   sold $60.00   | buy ≤ $65.00   | watch ≤ $75.00   | EU €99.00  ⏳ STALE THRESHOLD (103 j)
+   ask $63.95   sold $60.00   | buy ≤ $65.00   | watch ≤ $75.00   | EU €99.00  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $59.99 (le 2026-08-17, ehcards, 10 shop(s) vus) | cheapest live $110.00
    BEST → rbicru7  https://rbicru7.com/products/2023-24-donruss-optic-basketball-mega-box
 
@@ -119,7 +125,7 @@
         RC_YEAR  VERIFY  MARKET DATA INSUFFICIENT
    5. awesome          $   49.75  SOLD OUT  landed≈€  64.25  (score 1.00)
         RC_YEAR  MARKET DATA INSUFFICIENT
-   ask n/a      sold n/a      | buy ≤ $45.00   | watch ≤ $55.00   | EU n/a  ⏳ STALE THRESHOLD (103 j)
+   ask n/a      sold n/a      | buy ≤ $45.00   | watch ≤ $55.00   | EU n/a  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $45.00 (le 2026-08-17, worldchampion, 8 shop(s) vus) | cheapest live $89.99
    BEST → fancave  https://fancave.com/products/2023-24-panini-select-basketball-blaster-box
 
@@ -136,7 +142,7 @@
         RC_YEAR  VERIFY
    6. deichcards       $   89.90  SOLD OUT  landed≈€ 105.78  (score 1.00)
         RC_YEAR  VERIFY  FR
-   ask $75.00   sold $60.00   [ebay_sold 2026-08-17] | buy ≤ $55.00   | watch ≤ $65.00   | EU €134.00  ⏳ STALE THRESHOLD (103 j)
+   ask $75.00   sold $60.00   [ebay_sold 2026-08-17] | buy ≤ $55.00   | watch ≤ $65.00   | EU €134.00  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $64.95 (le 2026-08-19, rlsports, 10 shop(s) vus) | cheapest live $120.00
    BEST → rbicru7  https://rbicru7.com/products/2023-24-panini-select-basketball-mega-box-releases-5-17
 
@@ -153,7 +159,7 @@
         RC_YEAR
    6. rlsports         $   34.99  SOLD OUT  landed≈€  48.98  (score 1.00)
         RC_YEAR  VERIFY
-   ask n/a      sold $38.00   [ebay_sold 2026-08-30] | buy ≤ $32.00   | watch ≤ $50.00   | EU n/a  ⏳ STALE THRESHOLD (90 j)
+   ask n/a      sold $38.00   [ebay_sold 2026-08-30] | buy ≤ $32.00   | watch ≤ $50.00   | EU n/a  ⏳ STALE THRESHOLD (91 j)
    HISTORICAL LOW $19.99 (le 2026-08-17, hiddengems, 10 shop(s) vus) | cheapest live $50.00
    BEST → rbicru7  https://rbicru7.com/products/2023-24-panini-mosaic-basketball-blaster-box
 
@@ -183,7 +189,7 @@
         RC_YEAR  VERIFY  MARKET DATA INSUFFICIENT
    4. bleecker         $   80.00  SOLD OUT  landed≈€  95.54  (score 1.00)
         RC_YEAR  VERIFY  MARKET DATA INSUFFICIENT
-   ask n/a      sold n/a      | buy ≤ $70.00   | watch ≤ $80.00   | EU n/a  ⏳ STALE THRESHOLD (103 j)
+   ask n/a      sold n/a      | buy ≤ $70.00   | watch ≤ $80.00   | EU n/a  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $65.99 (le 2026-08-19, rlsports, 5 shop(s) vus) | cheapest live $99.99
    BEST → ehcards  https://ehcards.com/products/2023-24-panini-mosaic-basketball-mega-box
 
@@ -194,7 +200,7 @@
         RC_YEAR  VERIFY  MARKET DATA INSUFFICIENT
    3. bleecker         $   50.00  SOLD OUT  landed≈€  64.51  (score 1.00)
         RC_YEAR  VERIFY  MARKET DATA INSUFFICIENT
-   ask n/a      sold n/a      | buy ≤ $25.00   | watch ≤ $40.00   | EU n/a  ⏳ STALE THRESHOLD (103 j)
+   ask n/a      sold n/a      | buy ≤ $25.00   | watch ≤ $40.00   | EU n/a  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $50.00 (le 2026-08-17, bleecker, 3 shop(s) vus) | cheapest live $99.99
    BEST → collectorstore  https://collectorstore.com/products/2023-24-panini-prizm-basketball-hanger-box-orange-ice-prizm
 
@@ -211,7 +217,7 @@
         RC_YEAR  VERIFY
    6. bleecker         $   65.00  SOLD OUT  landed≈€  80.02  (score 1.00)
         RC_YEAR  VERIFY
-   ask $29.99   sold n/a      | buy ≤ $25.00   | watch ≤ $35.00   | EU n/a  ⏳ STALE THRESHOLD (103 j)
+   ask $29.99   sold n/a      | buy ≤ $25.00   | watch ≤ $35.00   | EU n/a  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $29.99 (le 2026-08-18, hiddengems, 7 shop(s) vus) | cheapest live $79.99
    BEST → boxseat  https://boxseatcollectibles.com/products/2023-24-panini-phoenix-basketball-trading-cards-mega-box
 
@@ -222,14 +228,14 @@
         RC_YEAR  VERIFY
    3. ehcards          $   54.99  SOLD OUT  landed≈€  69.67  (score 1.00)
         RC_YEAR
-   ask $54.99   sold n/a      | buy ≤ $40.00   | watch ≤ $50.00   | EU n/a  ⏳ STALE THRESHOLD (103 j)
+   ask $54.99   sold n/a      | buy ≤ $40.00   | watch ≤ $50.00   | EU n/a  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $40.00 (le 2026-08-18, sportscardjunction, 6 shop(s) vus) | aucun live
    RESTOCK TARGET $40.00  — surveillance, pas une valeur de marché
 
 ⛔ NO_GO   2023-24 Panini Donruss Optic Hanger   [PANINI_2023-24_OPTIC_HANGER]
    1. superior         $   75.00  IN STOCK  landed≈€  90.37  (score 1.00)
         ONLY_STOCK_SEEN  RC_YEAR  VERIFY
-   ask $75.00   sold n/a      | buy ≤ $25.00   | watch ≤ $40.00   | EU n/a  ⏳ STALE THRESHOLD (103 j)
+   ask $75.00   sold n/a      | buy ≤ $25.00   | watch ≤ $40.00   | EU n/a  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $75.00 (le 2026-08-18, superior, 1 shop(s) vus) | cheapest live $75.00
    BEST → superior  https://superiorsportsinvestments.com/products/2023-24-panini-donruss-optic-basketball-hanger-box-velocity-parallels
 
@@ -246,7 +252,7 @@
         RC_YEAR  VERIFY
    6. hiddengems       $   45.00  SOLD OUT  landed≈€  59.34  (score 1.00)
         RC_YEAR
-   ask $55.00   sold n/a      | buy ≤ $25.00   | watch ≤ $40.00   | EU n/a  ⏳ STALE THRESHOLD (103 j)
+   ask $55.00   sold n/a      | buy ≤ $25.00   | watch ≤ $40.00   | EU n/a  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $29.99 (le 2026-08-18, ehcards, 5 shop(s) vus) | cheapest live $55.00
    BEST → rbicru7  https://rbicru7.com/products/2023-24-panini-select-basketball-hanger-box
 
@@ -259,7 +265,7 @@
         RC_YEAR  VERIFY
    4. piecethegame     $   99.99  SOLD OUT  landed≈€ 116.22  (score 1.00)
         RC_YEAR
-   ask $80.00   sold n/a      | buy ≤ $60.00   | watch ≤ $75.00   | EU n/a  ⏳ STALE THRESHOLD (103 j)
+   ask $80.00   sold n/a      | buy ≤ $60.00   | watch ≤ $75.00   | EU n/a  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $80.00 (le 2026-08-18, sportscardjunction, 5 shop(s) vus) | cheapest live $400.00
    BEST → sandssportscards  https://sandssportscards.com/products/2023-24-panini-select-basketball-hobby-mega-box-green-shock-prizms
 
@@ -276,7 +282,7 @@
         RC_YEAR
    6. awesome          $  134.00  SOLD OUT  landed≈€ 151.40  (score 1.00)
         RC_YEAR
-   ask $134.00  sold n/a      | buy ≤ $90.00   | watch ≤ $110.00  | EU n/a  ⏳ STALE THRESHOLD (103 j)
+   ask $134.00  sold n/a      | buy ≤ $90.00   | watch ≤ $110.00  | EU n/a  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $89.99 (le 2026-09-28, piecethegame, 5 shop(s) vus) | cheapest live $290.00
    BEST → superior  https://superiorsportsinvestments.com/products/2023-24-panini-prizm-basketball-mega-rectangle-box-red-ice-prizms
 
@@ -293,7 +299,7 @@
         RC_YEAR  VERIFY
    6. deichcards       $   44.90  SOLD OUT  landed≈€  59.23  (score 1.00)
         RC_YEAR  VERIFY  FR
-   ask $39.99   sold n/a      | buy ≤ $30.00   | watch ≤ $40.00   | EU n/a  ⏳ STALE THRESHOLD (103 j)
+   ask $39.99   sold n/a      | buy ≤ $30.00   | watch ≤ $40.00   | EU n/a  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $29.99 (le 2026-11-26, collectorstore, 5 shop(s) vus) | aucun live
    RESTOCK TARGET $29.99  — surveillance, pas une valeur de marché
 
@@ -306,32 +312,32 @@
         RC_YEAR  VERIFY
    4. collectorstore   $  349.99  SOLD OUT  landed≈€ 374.82  (score 1.00)
         RC_YEAR
-   ask $149.94  sold n/a      | buy ≤ $110.00  | watch ≤ $140.00  | EU n/a  ⏳ STALE THRESHOLD (103 j)
+   ask $149.94  sold n/a      | buy ≤ $110.00  | watch ≤ $140.00  | EU n/a  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $149.94 (le 2026-08-18, awesome, 5 shop(s) vus) | aucun live
    RESTOCK TARGET $149.94  — surveillance, pas une valeur de marché
 
 ⛔ NO_GO   2023-24 Panini Hoops Blaster   [PANINI_2023-24_HOOPS_BLASTER]
-   1. piecethegame     $   59.99  IN STOCK  landed≈€  74.84  (score 1.00)
-        RC_YEAR  cheapest of 2 in stock
-   2. tanteo           $   67.90  IN STOCK  landed≈€  83.02  (score 1.00)
-        RC_YEAR  VERIFY  FR
-   3. e5sports         $   25.00  SOLD OUT  landed≈€  38.65  (score 1.00)
+   1. tanteo           $   67.90  IN STOCK  landed≈€  83.02  (score 1.00)
+        ONLY_STOCK_SEEN  RC_YEAR  VERIFY  FR
+   2. e5sports         $   25.00  SOLD OUT  landed≈€  38.65  (score 1.00)
         RC_YEAR  VERIFY
-   4. awesome          $   33.75  SOLD OUT  landed≈€  47.70  (score 1.00)
+   3. awesome          $   33.75  SOLD OUT  landed≈€  47.70  (score 1.00)
         RC_YEAR
-   5. bleecker         $   40.00  SOLD OUT  landed≈€  54.16  (score 1.00)
+   4. bleecker         $   40.00  SOLD OUT  landed≈€  54.16  (score 1.00)
         RC_YEAR  VERIFY
-   ask $60.00   sold n/a      | buy ≤ $25.00   | watch ≤ $35.00   | EU n/a  ⏳ STALE THRESHOLD (103 j)
-   HISTORICAL LOW $25.00 (le 2026-08-18, sportscardjunction, 6 shop(s) vus) | cheapest live $59.99
-   BEST → piecethegame  https://shoppieceofthegame.com/products/2023-24-panini-nba-hoops-basketball-retail-blaster-box
+   5. piecethegame     $   59.99  SOLD OUT  landed≈€  74.84  (score 1.00)
+        RC_YEAR
+   ask $60.00   sold n/a      | buy ≤ $25.00   | watch ≤ $35.00   | EU n/a  ⏳ STALE THRESHOLD (104 j)
+   HISTORICAL LOW $25.00 (le 2026-08-18, sportscardjunction, 6 shop(s) vus) | cheapest live $67.90
+   BEST → tanteo  https://tanteocartescollections.com/products/2023-24-panini-hoops-cartes-basketball-nba-6-pack-blaster-box
 
 — NO_DATA   2023-24 Panini Hoops Mega   [PANINI_2023-24_HOOPS_MEGA]
-   ask n/a      sold n/a      | buy ≤ $40.00   | watch ≤ $50.00   | EU n/a  ⏳ STALE THRESHOLD (103 j)
+   ask n/a      sold n/a      | buy ≤ $40.00   | watch ≤ $50.00   | EU n/a  ⏳ STALE THRESHOLD (104 j)
 
 ⛔ NO_GO   2023-24 Panini Mosaic Mega [Target Reactive Yellow/Green]   [PANINI_2023-24_MOSAIC_MEGA_TARGET]
    1. rbicru7          $  100.00  IN STOCK  landed≈€ 116.23  (score 1.00)
         ONLY_STOCK_SEEN  RC_YEAR  MARKET DATA INSUFFICIENT
-   ask n/a      sold n/a      | buy ≤ $70.00   | watch ≤ $80.00   | EU n/a  ⏳ STALE THRESHOLD (103 j)
+   ask n/a      sold n/a      | buy ≤ $70.00   | watch ≤ $80.00   | EU n/a  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $100.00 (le 2026-08-18, rbicru7, 1 shop(s) vus) | cheapest live $100.00
    BEST → rbicru7  https://rbicru7.com/products/2023-24-panini-mosaic-basketball-target-mega-box-reactive-yellow-green-fluorescent
 
@@ -362,7 +368,7 @@
         RC_YEAR
    2. piecethegame     $ 1699.99  (20 boîtes = $  85.00/boîte)  SOLD OUT  landed≈€ 100.71  (score 1.00)
         RC_YEAR
-   ask $1400.00 sold n/a      | buy ≤ $1120.00 | watch ≤ $1300.00 | EU n/a  ⏳ STALE THRESHOLD (103 j)
+   ask $1400.00 sold n/a      | buy ≤ $1120.00 | watch ≤ $1300.00 | EU n/a  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW case $1300.00 · $65.00/boîte (le 2026-08-18, ballgame, 3 shop(s) vus) | aucun live
    RESTOCK TARGET case $1300.00 · $65.00/boîte  — surveillance, pas une valeur de marché
 
@@ -396,7 +402,7 @@
         EUROLEAGUE
    6. superior         $   45.00  IN STOCK  landed≈€  59.34  (score 1.00)
         EUROLEAGUE  VERIFY
-   ask $25.00   sold n/a      | buy ≤ $20.00   | watch ≤ $25.00   | EU n/a  ⏳ STALE THRESHOLD (103 j)
+   ask $25.00   sold n/a      | buy ≤ $20.00   | watch ≤ $25.00   | EU n/a  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $9.95 (le 2026-08-18, cardiacs, 8 shop(s) vus) | cheapest live $15.00
    BEST → rbicru7  https://rbicru7.com/products/2023-24-panini-prizm-turkish-airlines-euroleague-basketball-blaster-box
 
@@ -452,17 +458,17 @@
 
 · SUIVI   2024-25 Panini Select Blaster   [PANINI_2024-25_SELECT_BLASTER]
    1. sportcards       $   29.95  IN STOCK  landed≈€  43.77  (score 1.00)
-        YEAR2  VERIFY  cheapest of 5 in stock
+        YEAR2  VERIFY  cheapest of 6 in stock
    2. ehcards          $   29.99  IN STOCK  landed≈€  43.81  (score 1.00)
         YEAR2
-   3. bleecker         $   35.00  IN STOCK  landed≈€  48.99  (score 1.00)
+   3. monmouth         $   34.99  IN STOCK  landed≈€  48.98  (score 1.00)
         YEAR2  VERIFY
-   4. stcuk            $   35.00  IN STOCK  landed≈€  48.99  (score 1.00)
+   4. bleecker         $   35.00  IN STOCK  landed≈€  48.99  (score 1.00)
+        YEAR2  VERIFY
+   5. stcuk            $   35.00  IN STOCK  landed≈€  48.99  (score 1.00)
         YEAR2  VERIFY  FR
-   5. superior         $   45.00  IN STOCK  landed≈€  59.34  (score 1.00)
+   6. superior         $   45.00  IN STOCK  landed≈€  59.34  (score 1.00)
         YEAR2  VERIFY
-   6. collectorstore   $   14.99  SOLD OUT  landed≈€  28.29  (score 1.00)
-        YEAR2
    ask $4.00    sold n/a      | buy ≤ n/a      | watch ≤ n/a      | EU n/a
    HISTORICAL LOW $14.99 (le 2026-11-26, collectorstore, 12 shop(s) vus) | cheapest live $29.95
    BEST → sportcards  https://sportcards.com/products/2024-25-panini-select-basketball-6-pack-blaster-box
@@ -597,16 +603,16 @@
 
 · SUIVI   2024-25 Panini Donruss Mega   [PANINI_2024-25_DONRUSS_MEGA]
    1. ehcards          $   44.99  IN STOCK  landed≈€  59.33  (score 1.00)
-        YEAR2  cheapest of 3 in stock
+        YEAR2  cheapest of 4 in stock
    2. piecethegame     $   49.95  IN STOCK  landed≈€  64.46  (score 1.00)
         YEAR2
-   3. tanteo           $   64.90  IN STOCK  landed≈€  79.92  (score 1.00)
+   3. monmouth         $   49.99  IN STOCK  landed≈€  64.50  (score 1.00)
+        YEAR2  VERIFY
+   4. tanteo           $   64.90  IN STOCK  landed≈€  79.92  (score 1.00)
         YEAR2  VERIFY  FR
-   4. hiddengems       $   25.00  SOLD OUT  landed≈€  38.65  (score 1.00)
+   5. hiddengems       $   25.00  SOLD OUT  landed≈€  38.65  (score 1.00)
         YEAR2
-   5. nickscards       $   29.95  SOLD OUT  landed≈€  43.77  (score 1.00)
-        YEAR2
-   6. cardiacs         $   34.95  SOLD OUT  landed≈€  48.94  (score 1.00)
+   6. nickscards       $   29.95  SOLD OUT  landed≈€  43.77  (score 1.00)
         YEAR2
    ask $44.99   sold n/a      | buy ≤ n/a      | watch ≤ n/a      | EU n/a
    HISTORICAL LOW $25.00 (le 2026-08-18, hiddengems, 11 shop(s) vus) | cheapest live $44.99
@@ -630,19 +636,17 @@
    BEST → ehcards  https://ehcards.com/products/2024-25-panini-hoops-nba-basketball-6-pack-blaster-box
 
 · SUIVI   2024-25 Panini Totally Certified Blaster   [PANINI_2024-25_TOTALLY_CERTIFIED_BLASTER]
-   1. sandssportscards $   30.00  IN STOCK  landed≈€  43.82  (score 1.00)
-        🔹STRONG_DEAL -42%  YEAR2  cheapest of 3 in stock
-   2. tanteo           $   39.95  IN STOCK  landed≈€  54.11  (score 1.00)
-        YEAR2  VERIFY  FR
-   3. superior         $   52.00  IN STOCK  landed≈€  66.58  (score 1.00)
+   1. tanteo           $   39.95  IN STOCK  landed≈€  54.11  (score 1.00)
+        YEAR2  VERIFY  cheapest of 2 in stock  FR
+   2. superior         $   52.00  IN STOCK  landed≈€  66.58  (score 1.00)
         YEAR2  VERIFY
-   4. awesome          $   24.75  SOLD OUT  landed≈€  38.39  (score 1.00)
+   3. awesome          $   24.75  SOLD OUT  landed≈€  38.39  (score 1.00)
         YEAR2
-   5. collectorstore   $   24.99  SOLD OUT  landed≈€  38.64  (score 1.00)
+   4. collectorstore   $   24.99  SOLD OUT  landed≈€  38.64  (score 1.00)
         YEAR2
    ask $52.00   sold n/a      | buy ≤ n/a      | watch ≤ n/a      | EU n/a
-   HISTORICAL LOW $24.75 (le 2026-08-18, awesome, 5 shop(s) vus) | cheapest live $30.00
-   BEST → sandssportscards  https://sandssportscards.com/products/2024-25-panini-nba-totally-certified-basketball-trading-card-blaster-box
+   HISTORICAL LOW $24.75 (le 2026-08-18, awesome, 5 shop(s) vus) | cheapest live $39.95
+   BEST → tanteo  https://tanteocartescollections.com/products/2024-25-panini-totally-certified-cartes-basketball-nba-blaster-box
 
 · SUIVI   2024-25 Panini Totally Certified Mega   [PANINI_2024-25_TOTALLY_CERTIFIED_MEGA]
    1. hiddengems       $   50.00  SOLD OUT  landed≈€  64.51  (score 1.00)
@@ -739,7 +743,7 @@
         RC_YEAR  NBPA  VERIFY
    6. bleecker         $   45.00  SOLD OUT  landed≈€  59.34  (score 1.00)
         RC_YEAR  NBPA  VERIFY
-   ask $120.00  sold n/a      | buy ≤ $35.00   | watch ≤ $45.00   | EU n/a  ⏳ STALE THRESHOLD (103 j)
+   ask $120.00  sold n/a      | buy ≤ $35.00   | watch ≤ $45.00   | EU n/a  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $23.99 (le 2026-08-23, rlsports, 11 shop(s) vus) | cheapest live $140.00
    BEST → superior  https://superiorsportsinvestments.com/products/2023-24-topps-chrome-basketball-blaster-box
 
@@ -897,34 +901,34 @@
 
 · SUIVI   2025-26 Topps Hoops Blaster   [TOPPS_2025-26_HOOPS_BLASTER]
    1. piecethegame     $   34.99  IN STOCK  landed≈€  48.98  (score 1.00)
-        cheapest of 8 in stock
+        cheapest of 9 in stock
    2. rbicru7          $   35.00  IN STOCK  landed≈€  48.99  (score 1.00)
    3. monmouth         $   35.99  IN STOCK  landed≈€  50.02  (score 1.00)
         VERIFY
    4. dacardworldeu    $   37.44  IN STOCK  landed≈€  51.52  (score 1.00)
         VERIFY  FR
    5. ehcards          $   39.99  IN STOCK  landed≈€  54.15  (score 1.00)
-   6. bleecker         $   50.00  IN STOCK  landed≈€  64.51  (score 1.00)
-        VERIFY
+   6. fancave          $   39.99  IN STOCK  landed≈€  54.15  (score 1.00)  🔔
+        🔹RESTOCK +4j  VERIFY
    ask $29.95   sold n/a      | buy ≤ n/a      | watch ≤ n/a      | EU €37.49
    HISTORICAL LOW $24.95 (le 2026-08-19, columbia, 16 shop(s) vus) | cheapest live $34.99
    BEST → piecethegame  https://shoppieceofthegame.com/products/2025-26-topps-hoops-basketball-blaster-box
 
 · SUIVI   2025-26 Topps Hoops Value Box   [TOPPS_2025-26_HOOPS_VALUE_BOX]
    1. hiddengems       $   29.99  IN STOCK  landed≈€  43.81  (score 1.00)
-        cheapest of 4 in stock
+        cheapest of 5 in stock
    2. mafiosicards_shop $   35.00  IN STOCK  landed≈€  48.99  (score 1.00)
         FR
    3. boxseat          $   39.99  IN STOCK  landed≈€  54.15  (score 1.00)
         VERIFY
    4. qscards          $   45.00  IN STOCK  landed≈€  59.34  (score 1.00)
         VERIFY  FR
-   5. rlsports         $   27.99  SOLD OUT  landed≈€  41.74  (score 1.00)
+   5. sportcards       $   60.00  IN STOCK  landed≈€  74.85  (score 1.00)
         VERIFY
-   6. deichcards       $   30.00  SOLD OUT  landed≈€  43.82  (score 1.00)
-        VERIFY  FR
+   6. rlsports         $   27.99  SOLD OUT  landed≈€  41.74  (score 1.00)
+        VERIFY
    ask $29.99   sold n/a      | buy ≤ n/a      | watch ≤ n/a      | EU €39.00
-   HISTORICAL LOW $27.99 (le 2026-08-30, rlsports, 4 shop(s) vus) | cheapest live $29.99
+   HISTORICAL LOW $27.99 (le 2026-08-30, rlsports, 5 shop(s) vus) | cheapest live $29.99
    BEST → hiddengems  https://www.hiddengemscardshop.com/products/2025-26-topps-hoops-basketball-value-box
 
 · SUIVI   2025-26 Topps Signature Class Value Box   [TOPPS_2025-26_SIGNATURE_CLASS_VALUE_BOX]
@@ -1375,18 +1379,17 @@
    BEST → piecethegame  https://shoppieceofthegame.com/products/2024-25-panini-prizm-basketball-retail-box-pack
 
 · SUIVI   2024-25 Panini Prizm Retail Box   [PANINI_2024-25_PRIZM_RETAIL_BOX]
-   1. piecethegame     $   99.99  IN STOCK  landed≈€ 116.22  (score 1.00)
-        cheapest of 2 in stock
-   2. awesome          $  104.75  IN STOCK  landed≈€ 121.14  (score 1.00)
-   3. awesome          $    0.00  (20 boîtes = $   0.00/boîte)  SOLD OUT  landed≈€  12.79  (score 1.00)
+   1. monmouth         $   89.99  IN STOCK  landed≈€ 105.87  (score 1.00)
+        VERIFY  cheapest of 3 in stock
+   2. piecethegame     $   99.99  IN STOCK  landed≈€ 116.22  (score 1.00)
+   3. awesome          $  104.75  IN STOCK  landed≈€ 121.14  (score 1.00)
+   4. awesome          $    0.00  (20 boîtes = $   0.00/boîte)  SOLD OUT  landed≈€  12.79  (score 1.00)
         NO_PRICE
-   4. columbia         $   69.99  SOLD OUT  landed≈€  85.19  (score 1.00)
-   5. cardiacs         $   74.95  SOLD OUT  landed≈€  90.32  (score 1.00)
-   6. bleecker         $  115.00  SOLD OUT  landed≈€ 131.74  (score 1.00)
-        VERIFY
+   5. columbia         $   69.99  SOLD OUT  landed≈€  85.19  (score 1.00)
+   6. cardiacs         $   74.95  SOLD OUT  landed≈€  90.32  (score 1.00)
    ask $84.75   sold n/a      | buy ≤ n/a      | watch ≤ n/a      | EU n/a
-   HISTORICAL LOW $69.99 (le 2026-09-06, columbia, 6 shop(s) vus) | cheapest live $99.99
-   BEST → piecethegame  https://shoppieceofthegame.com/products/2024-25-panini-prizm-basketball-retail-box
+   HISTORICAL LOW $69.99 (le 2026-09-06, columbia, 6 shop(s) vus) | cheapest live $89.99
+   BEST → monmouth  https://monmouthcards.com/products/2024-25-panini-prizm-basketball-retail-box
 
 · SUIVI   2024-25 Panini Select Hanger   [PANINI_2024-25_SELECT_HANGER]
    1. superior         $   32.00  IN STOCK  landed≈€  45.89  (score 1.00)
@@ -1459,7 +1462,7 @@
 
 · SUIVI   2025-26 Panini Hoops Hanger   [PANINI_2025-26_HOOPS_HANGER]
    1. hiddengems       $   14.99  IN STOCK  landed≈€  28.29  (score 1.00)
-        🔹STRONG_DEAL -32%  cheapest of 12 in stock
+        🔹STRONG_DEAL -32%  cheapest of 13 in stock
    2. rbicru7          $   15.00  IN STOCK  landed≈€  28.30  (score 1.00)
         🔹STRONG_DEAL -32%
    3. cbhobby          $   17.00  IN STOCK  landed≈€  30.37  (score 1.00)
@@ -1691,7 +1694,7 @@
         RC_YEAR  VERIFY  MARKET DATA INSUFFICIENT
    6. awesome          $  680.75  SOLD OUT  landed≈€ 716.96  (score 1.00)
         RC_YEAR  MARKET DATA INSUFFICIENT
-   ask n/a      sold n/a      | buy ≤ $250.00  | watch ≤ $300.00  | EU n/a  ⏳ STALE THRESHOLD (103 j)
+   ask n/a      sold n/a      | buy ≤ $250.00  | watch ≤ $300.00  | EU n/a  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $200.00 (le 2026-08-17, sportscardjunction, 8 shop(s) vus) | cheapest live $349.95
    BEST → kutogo  https://kutogo.com/product/2023-24-panini-court-kings-basketball-hobby-box/
 
@@ -1704,7 +1707,7 @@
         RC_YEAR
    4. worldchampion    $  175.00  SOLD OUT  landed≈€ 193.81  (score 1.00)
         RC_YEAR  VERIFY
-   ask $399.95  sold n/a      | buy ≤ $275.00  | watch ≤ $320.00  | EU n/a  ⏳ STALE THRESHOLD (103 j)
+   ask $399.95  sold n/a      | buy ≤ $275.00  | watch ≤ $320.00  | EU n/a  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $140.00 (le 2026-08-17, sportscardjunction, 7 shop(s) vus) | aucun live
    RESTOCK TARGET $140.00  — surveillance, pas une valeur de marché
 
@@ -1721,7 +1724,7 @@
         RC_YEAR  VERIFY  MARKET DATA INSUFFICIENT
    6. bleecker         $  700.00  SOLD OUT  landed≈€ 736.87  (score 1.00)
         RC_YEAR  VERIFY  MARKET DATA INSUFFICIENT
-   ask n/a      sold n/a      | buy ≤ $250.00  | watch ≤ $300.00  | EU n/a  ⏳ STALE THRESHOLD (103 j)
+   ask n/a      sold n/a      | buy ≤ $250.00  | watch ≤ $300.00  | EU n/a  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $389.95 (le 2026-09-07, kutogo, 10 shop(s) vus) | cheapest live $389.95
    BEST → kutogo  https://kutogo.com/product/2023-24-panini-donruss-optic-basketball-hobby-box/
 
@@ -1738,7 +1741,7 @@
         RC_YEAR  VERIFY  MARKET DATA INSUFFICIENT
    6. piecethegame     $  599.99  SOLD OUT  landed≈€ 633.42  (score 1.00)
         RC_YEAR  MARKET DATA INSUFFICIENT
-   ask n/a      sold n/a      | buy ≤ $300.00  | watch ≤ $350.00  | EU n/a  ⏳ STALE THRESHOLD (103 j)
+   ask n/a      sold n/a      | buy ≤ $300.00  | watch ≤ $350.00  | EU n/a  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $534.00 (le 2026-08-17, awesome, 9 shop(s) vus) | cheapest live $559.95
    BEST → kutogo  https://kutogo.com/product/2023-24-panini-select-basketball-hobby-box/
 
@@ -1755,7 +1758,7 @@
         RC_YEAR  MARKET DATA INSUFFICIENT
    6. worldchampion    $ 1400.00  SOLD OUT  landed≈€1460.95  (score 1.00)
         RC_YEAR  VERIFY  MARKET DATA INSUFFICIENT
-   ask n/a      sold n/a      | buy ≤ $900.00  | watch ≤ $1000.00 | EU n/a  ⏳ STALE THRESHOLD (103 j)
+   ask n/a      sold n/a      | buy ≤ $900.00  | watch ≤ $1000.00 | EU n/a  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $964.99 (le 2026-09-28, piecethegame, 9 shop(s) vus) | cheapest live $1399.95
    BEST → kutogo  https://kutogo.com/product/2023-24-panini-prizm-basketball-hobby-box/
 
@@ -1772,7 +1775,7 @@
         RC_YEAR
    6. deichcards       $  409.00  SOLD OUT  landed≈€ 435.86  (score 1.00)
         RC_YEAR  VERIFY  FR
-   ask $439.95  sold n/a      | buy ≤ $350.00  | watch ≤ $400.00  | EU n/a  ⏳ STALE THRESHOLD (103 j)
+   ask $439.95  sold n/a      | buy ≤ $350.00  | watch ≤ $400.00  | EU n/a  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $324.99 (le 2026-08-17, columbia, 11 shop(s) vus) | cheapest live $499.95
    BEST → collectorstore  https://collectorstore.com/products/2023-24-panini-contenders-basketball-hobby-box
 
@@ -1990,7 +1993,7 @@
         RC_YEAR
    3. awesome          $ 5945.00  (20 boîtes = $ 297.25/boîte)  SOLD OUT  landed≈€ 320.26  (score 1.00)
         RC_YEAR
-   ask $5945.00 sold n/a      | buy ≤ $4800.00 | watch ≤ $5600.00 | EU n/a  ⏳ STALE THRESHOLD (103 j)
+   ask $5945.00 sold n/a      | buy ≤ $4800.00 | watch ≤ $5600.00 | EU n/a  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW case $3700.00 · $185.00/boîte (le 2026-09-07, kutogo, 3 shop(s) vus) | cheapest live $3699.95
    BEST → kutogo  https://kutogo.com/product/2023-24-panini-mosaic-basketball-fast-break-20-box-case/
 
@@ -2184,7 +2187,7 @@
         RC_YEAR  NBPA  VERIFY
    6. piecethegame     $  724.99  SOLD OUT  landed≈€ 762.72  (score 1.00)
         RC_YEAR  NBPA
-   ask $369.95  sold $300.00  [stockx 2026-08-18] | buy ≤ $260.00  | watch ≤ $300.00  | EU n/a  ⏳ STALE THRESHOLD (103 j)
+   ask $369.95  sold $300.00  [stockx 2026-08-18] | buy ≤ $260.00  | watch ≤ $300.00  | EU n/a  ⏳ STALE THRESHOLD (104 j)
    HISTORICAL LOW $369.95 (le 2026-08-18, cardiacs, 9 shop(s) vus) | aucun live
    RESTOCK TARGET $369.95  — surveillance, pas une valeur de marché
 
@@ -2434,7 +2437,7 @@
 
 · SUIVI   2025-26 Topps Chrome Black Hobby [Chrome Black]   [TOPPS_2025-26_CHROME_BLACK_HOBBY]
    1. stcuk            $  375.00  IN STOCK  landed≈€ 400.69  (score 1.00)
-        VERIFY  cheapest of 13 in stock  FR
+        VERIFY  cheapest of 14 in stock  FR
    2. worldchampion    $  400.00  IN STOCK  landed≈€ 426.55  (score 1.00)
         🔹STRONG_DEAL -37%  VERIFY
    3. dennistheripper  $  439.99  IN STOCK  landed≈€ 467.91  (score 1.00)
@@ -2478,7 +2481,7 @@
 
 · SUIVI   2025-26 Topps Signature Class Hobby   [TOPPS_2025-26_SIGNATURE_CLASS_HOBBY]
    1. stcuk            $  425.00  IN STOCK  landed≈€ 452.41  (score 1.00)
-        VERIFY  cheapest of 19 in stock  FR
+        VERIFY  cheapest of 20 in stock  FR
    2. cardiacs         $  439.95  IN STOCK  landed≈€ 467.87  (score 1.00)
    3. collectorstore   $  439.95  IN STOCK  landed≈€ 467.87  (score 1.00)
    4. dennistheripper  $  449.99  IN STOCK  landed≈€ 478.26  (score 1.00)
@@ -2601,7 +2604,7 @@
 
 · CANDIDAT   2025-26 Panini Select EuroLeague Hobby   [PANINI_2025-26_EUROLEAGUE_SELECT_HOBBY]  ⚑ euroleague
    1. rbicru7          $   75.00  IN STOCK  landed≈€  90.37  (score 1.00)
-        EUROLEAGUE  cheapest of 5 in stock  MARKET DATA INSUFFICIENT
+        EUROLEAGUE  cheapest of 6 in stock  MARKET DATA INSUFFICIENT
    2. awesome          $   79.75  IN STOCK  landed≈€  95.28  (score 1.00)
         EUROLEAGUE  MARKET DATA INSUFFICIENT
    3. collectorstore   $   79.95  IN STOCK  landed≈€  95.49  (score 1.00)
@@ -2610,10 +2613,10 @@
         EUROLEAGUE  MARKET DATA INSUFFICIENT
    5. dacardworldeu    $  110.44  IN STOCK  landed≈€ 127.03  (score 1.00)
         EUROLEAGUE  VERIFY  MARKET DATA INSUFFICIENT  FR
-   6. columbia         $   74.99  SOLD OUT  landed≈€  90.36  (score 1.00)
-        EUROLEAGUE  MARKET DATA INSUFFICIENT
+   6. sportcards       $  140.00  IN STOCK  landed≈€ 157.60  (score 1.00)
+        EUROLEAGUE  VERIFY  MARKET DATA INSUFFICIENT
    ask n/a      sold n/a      | buy ≤ n/a      | watch ≤ n/a      | EU €170.99
-   HISTORICAL LOW $74.99 (le 2026-08-22, columbia, 9 shop(s) vus) | cheapest live $75.00
+   HISTORICAL LOW $74.99 (le 2026-08-22, columbia, 10 shop(s) vus) | cheapest live $75.00
    BEST → rbicru7  https://rbicru7.com/products/2025-26-panini-select-euroleague-basketball-hobby-box
 
 · CANDIDAT   2025-26 Panini Select EuroLeague FOTL   [PANINI_2025-26_EUROLEAGUE_SELECT_FOTL]  ⚑ euroleague
@@ -3030,17 +3033,17 @@
 
 · SUIVI   2024-25 Panini Donruss EuroLeague Hobby   [PANINI_2024-25_DONRUSS_EUROLEAGUE_HOBBY]  ⚑ False
    1. sportscardjunction $   50.00  IN STOCK  landed≈€  64.51  (score 1.00)
-        🔹SEUL_EN_STOCK  🔹STRONG_DEAL -29%  UNLICENSED  EUROLEAGUE  VERIFY
-   2. columbia         $   49.99  SOLD OUT  landed≈€  64.50  (score 1.00)
+        🔹STRONG_DEAL -29%  UNLICENSED  EUROLEAGUE  VERIFY  cheapest of 2 in stock
+   2. monmouth         $   59.99  IN STOCK  landed≈€  74.84  (score 1.00)
+        🔹DEAL -14%  UNLICENSED  EUROLEAGUE  VERIFY
+   3. columbia         $   49.99  SOLD OUT  landed≈€  64.50  (score 1.00)
         UNLICENSED  EUROLEAGUE
-   3. bleecker         $   50.00  SOLD OUT  landed≈€  64.51  (score 1.00)
+   4. bleecker         $   50.00  SOLD OUT  landed≈€  64.51  (score 1.00)
         UNLICENSED  EUROLEAGUE  VERIFY
-   4. awesome          $   58.75  SOLD OUT  landed≈€  73.56  (score 1.00)
+   5. awesome          $   58.75  SOLD OUT  landed≈€  73.56  (score 1.00)
         UNLICENSED  EUROLEAGUE
-   5. rlsports         $   74.99  SOLD OUT  landed≈€  90.36  (score 1.00)
+   6. rlsports         $   74.99  SOLD OUT  landed≈€  90.36  (score 1.00)
         UNLICENSED  EUROLEAGUE  VERIFY
-   6. deichcards       $   99.90  SOLD OUT  landed≈€ 116.12  (score 1.00)
-        UNLICENSED  EUROLEAGUE  VERIFY  FR
    ask $69.99   sold n/a      | buy ≤ n/a      | watch ≤ n/a      | EU n/a
    HISTORICAL LOW $49.95 (le 2026-09-24, cardvault, 7 shop(s) vus) | cheapest live $50.00
    BEST → sportscardjunction  https://sportscardjunction.com/products/2024-25-panini-donruss-turkish-airlines-euro-league-basketball-hobby-box
@@ -3609,14 +3612,13 @@
      historical low     2024-25 Panini Revolution Blaster                                  $21.99 (2026-08-18, 12 shop(s))
 
 ========================================================================
-  🩺 SANTÉ DES SOURCES — 5 anomalie(s)
+  🩺 SANTÉ DES SOURCES — 4 anomalie(s)
 ========================================================================
-  DEGRADED  cardvault            volume 375 contre une base récente de 1560
   DEGRADED  shopuscards          6 passages interrompus sur 6 (dernier : PARTIAL:BUDGET)
   DEAD      stickerpoint         6 passages complets consécutifs à 0 produit
   DEAD      supercollectors      6 passages complets consécutifs à 0 produit
   DEGRADED  wolfdentcg           6 passages interrompus sur 6 (dernier : PAGINATION_INCOMPLETE)
-  44 HEALTHY · 27 SKIPPED · 3 DEGRADED · 2 DEAD
+  45 HEALTHY · 27 SKIPPED · 2 DEGRADED · 2 DEAD
 
 ========================================================================
   ⛔ BLOCKLIST — 2 domaine(s) jamais crawlés
@@ -3656,5 +3658,5 @@
   2025-26_COURT_KINGS_HOBBY                €  179.90  tanteo      
   2025-26_HOOPS_HOBBY                      €  249.00  qscards     
 
-CSV → /home/runner/work/wemby-hunt/wemby-hunt/out/deals_2026-11-28T21-30-22.csv
+CSV → /home/runner/work/wemby-hunt/wemby-hunt/out/deals_2026-11-29T08-46-26.csv
 HTML → /home/runner/work/wemby-hunt/wemby-hunt/out/index.html
